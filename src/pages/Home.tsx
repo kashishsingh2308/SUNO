@@ -57,11 +57,11 @@ export function Home({ searchQuery, onUploadClick }: HomeProps) {
         <div className="w-48 h-48 rounded-2xl bg-gradient-to-br from-neon-pink/40 to-deep-black neon-glow flex items-center justify-center group overflow-hidden relative">
           <Music2 size={80} className="text-white opacity-10 group-hover:opacity-30 transition-opacity" />
           <div className="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/80 to-transparent">
-             <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/50">Collection</span>
+             <span className="text-[10px] font-bold uppercase tracking-[0.2em] text-white/50">Enjoy Your Rhythm</span>
           </div>
         </div>
         <div className="flex-1">
-          <h1 className="text-6xl font-black mb-4 tracking-tighter italic text-white uppercase tracking-tight">Vault</h1>
+          <h1 className="text-6xl font-black mb-4 tracking-tighter italic text-white uppercase tracking-tight">SUNO</h1>
           <div className="flex items-center gap-4 text-zinc-500 font-medium">
             <span className="flex items-center gap-1.5"><Music size={14} /> {songs.length} audio files</span>
             <span className="w-1 h-1 bg-zinc-800 rounded-full" />
